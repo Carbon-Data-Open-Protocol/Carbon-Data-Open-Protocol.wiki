@@ -16,4 +16,31 @@ It is recommended that GIS file records are linked to project types rather than 
 
 The metadata also captures the time period for which the information in GIS file is valid. 
 
-Therefore, the GIS file Entity structure would look like: 
+Therefore, the GIS file Entity structure would look like:
+
+[PICTURE HERE]
+
+Proposed structure of the GIS File entity, capturing all metadata: 
+
+field_name | cardinality (TBD) | datatype | required_optional
+-- | -- | -- | --
+File Name | 1..1 | string | required
+File Format | 1..1? | ENUM | required
+Validity Start Date | 1..1 | time stamp | required
+Validity End Date | 0..1 | time stamp | optional
+File Status | 1..1 | ENUM | required
+File Created On | 1..1 | time stamp | required
+File Edited On | 0..1 | time stamp | optional
+File Deleted On | 0..1 | time stamp | optional
+Area Type | 1..* | ENUM | optional
+Geometry Type | 1..1 | ENUM | optional
+
+File Status Enum values: 
+* ACTIVE 
+* ARCHIVED 
+* ACQUIRED 
+* CANCELLED 
+* FAILED 
+* PLANNED 
+* POTENTIAL 
+* REJECTED 
