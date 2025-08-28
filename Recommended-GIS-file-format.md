@@ -44,3 +44,31 @@ File Status Enum values:
 * PLANNED 
 * POTENTIAL 
 * REJECTED 
+
+Geometry Type Enum: 
+* Polygon 
+* MultiPolygon 
+
+Area Type Enum should resolve to an entity structured like below:
+
+Area Type Name | Data Type
+-- | --
+Project Area | Vector
+Reference Area | Vector
+Leakage Area | Vector
+Planting Area | Vector
+Project Accounting Area | Vector
+Donor Pool/Control Area | Vector
+Administrative Boundaries | Vector
+Deforested/Degraded Area | Vector
+Fire Analysis Area | Vector
+Land  Ownership Area | Vector
+Buffer Area | Vector
+Canon stocks | Raster
+Land cover/biomes | Raster
+Forest loss/gain/change | Raster
+Canopy cover height | Raster
+Biomass | Raster
+
+> It should be noted that the above list is not final and exhaustive. It’s recommended that this is a separate entity (table) which can be updated as per requirements and feedback.
+
