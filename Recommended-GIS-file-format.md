@@ -1,4 +1,4 @@
-**Capturing point, line and area data related to carbon projects **
+**Capturing point, line and area data related to carbon projects**
 # Why GIS files are required and useful in the context of carbon projects 
 GIS files are invaluable in managing geographic properties of carbon projects. They allow for precise spatial representation of project areas, enabling effective monitoring, visualization, and analysis. These files facilitate communication between stakeholders, provide the foundation for reporting, and enhance the integration of carbon projects into geospatial systems. 
 
