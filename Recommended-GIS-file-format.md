@@ -72,3 +72,46 @@ Biomass | Raster
 
 > It should be noted that the above list is not final and exhaustive. It’s recommended that this is a separate entity (table) which can be updated as per requirements and feedback.
 
+# Information captured in GIS file 
+GIS files for carbon projects should encode the following data in vector format: 
+* Project area: The geographical boundary of the carbon project. 
+* Reference area: The baseline area against which the project impact is assessed. 
+* Donor pool/control area: Areas contributing to or controlling carbon benefits. 
+* Leakage area: Zones where emissions might shift due to project activities. 
+* Planting area: Locations designated for afforestation or reforestation. 
+* Administrative boundaries: Political or administrative divisions relevant to project activities. 
+
+It has been also identified that capturing data in raster format is useful at certain stages of project lifecycle. There is a similar file format, GeoTIFF, which enables capturing this type of information. Such files can capture data like: 
+* Carbon stocks: Carbon stocks estimate the amount of carbon stored in biomass. 
+* Land cover/biomass: Classifies land cover types and measures organic material for carbon storage. 
+* Forest loss/gain/change: Tracks forest cover changes to evaluate project impact. 
+* Canopy cover height: Measures forest canopy height to assess health, growth and carbon potential. 
+* Biomass: Quantifies the weight of total organic material to estimate carbon stocks. 
+
+As outlined in the previous section, the type of information captured in GIS files should be linked to project type. Below table provides a mapping of required and recommended content per project type:
+
+Project Type | Required Information | Recommended Information
+-- | -- | --
+TBD | TBD | TBD
+b |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+
+Coordinates in GeoJSON file should be captured with usage of EPSG:4326 standard. It is the standard coordinate reference system for latitude and longitude on Earth, using the World Geodetic System 1984 (WGS84) datum. 
+
+It’s important to note, that the technical structure of GeoJSON files should be valid. This can be tested by tools performing parsing and validation of a file such as [geojsonlint.com](geojsonlint.com)
+
+# Additional notes 
+
+File formats can be transformed from one to another with usage of tools such as: 
+* GDAL 
+* Geopandas 
+* Shapely 
+* Rasterio
