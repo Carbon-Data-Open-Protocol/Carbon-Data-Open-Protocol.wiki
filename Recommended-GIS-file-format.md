@@ -18,7 +18,7 @@ The metadata also captures the time period for which the information in GIS file
 
 Therefore, the GIS file Entity structure would look like:
 
-[PICTURE HERE]
+<img width="797" height="245" alt="Location Entity Structure" src="https://github.com/user-attachments/assets/5e499e2e-95eb-427c-9876-98c246be548a" />
 
 Proposed structure of the GIS File entity, capturing all metadata: 
 
