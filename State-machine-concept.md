@@ -6,4 +6,6 @@ More broadly, modelling lifecycle state as a first-class attribute future‑proo
 
 Below are state flow diagrams for unit, when it's considered a regular one and when it's created as a buffer:
 ![CDOP Diagrams - Unit State Flow](https://github.com/user-attachments/assets/2703393e-a315-40b9-8c54-9afc4b241d66)
+Unit state flow
 ![CDOP Diagrams - Buffer State Flow](https://github.com/user-attachments/assets/84e3fb4e-b791-432d-8657-575329c06629)
+Buffer state flow
